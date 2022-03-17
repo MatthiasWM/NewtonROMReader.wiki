@@ -66,6 +66,7 @@ Add bank selection.
  - revive disassembler and add Rex disassembly
  - write pattern matcher to cross references labels in US, D, and FR ROM
  - write app to patch ROM using ARM .obj file
+ - find extra check in Watson ROM, patch it, and enable any software on the FR ROM
  - add patch to open in-situ programming backdoor
  - add patch for Y2010 for US, D, and FR 
  - user request for more patches, docs on how to patch the ROM
