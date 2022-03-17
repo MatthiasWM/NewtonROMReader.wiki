@@ -46,6 +46,9 @@ Add bank selection.
 
  - low end: add a jumper to choose banks
  - high end: add auxiliary CPU to choose banks via software, PLC? EEPROM?
+   - check MAX PCA9559 to immediately set the bank selection at startup
+   - check ATtiny (how do we send it commands?)
+   - check PicAxe CPUs
 
 ## Newton OS
 
