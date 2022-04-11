@@ -6,12 +6,13 @@ Though [Einstein](https://github.com/pguyot/Einstein) clears this data when it l
 
 This list is intended to be a definitive list of Clean ROM images: images created by reading the ROM board directly.
 
-| Device | Model | Major/Minor | Revision | Size | SHA1 |
-| ------ | ----- | ----------- | -------- | ---- | ---- |
+| Device | Model | Language | Major/Minor | Revision | Size | SHA1 |
+| ------ | ----- | -------- | ----------- | -------- | ---- | ---- |
 | MessagePad 2000 | DVT |
 | MessagePad 2000 | EVT | 
-| MessagePad 2100 | production | 2.1 | 717006 | 8388608 | ? |
-| eMate 300 | production | 2.2 | 737041 | 8388608 | `c89279bfb241d91dc6eaaa5fd43e9a60279f8543` |
+| MessagePad 2100 | production | DE | 2.1 | ? | 8388608 | ? |
+| MessagePad 2100 | production | EN | 2.1 | 717006 | 8388608 | ? |
+| eMate 300 | production | EN | 2.2 | 737041 | 8388608 | `c89279bfb241d91dc6eaaa5fd43e9a60279f8543` |
 
 **Model** is to indicate whether the ROM board came from a prototype, DVT, EVT, or production model.
 
