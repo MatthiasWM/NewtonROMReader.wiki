@@ -10,7 +10,7 @@ This list is intended to be a definitive list of Clean ROM images: images create
 | ------ | ----- | -------- | ----------- | -------- | ---- | ---- |
 | MessagePad 2000 | DVT |
 | MessagePad 2000 | EVT | 
-| MessagePad 2100 | production | DE | 2.1 | ? | 8388608 | ? |
+| MessagePad 2x00 | production | DE | 2.1 | 747129 | 8388608 | d2b8371a11cc94252d7e64052bcd11d78ba0a6ac |
 | MessagePad 2100 | production | EN | 2.1 | 717006 | 8388608 | ? |
 | eMate 300 | production | EN | 2.2 | 737041 | 8388608 | `c89279bfb241d91dc6eaaa5fd43e9a60279f8543` |
 
